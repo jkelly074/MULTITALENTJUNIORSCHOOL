@@ -1,0 +1,13 @@
+{
+  "name": "multitalent-junior-school-iganga",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Multitalent Junior School Iganga - HTML/CSS/JS frontend with a dependency-free Node.js backend.",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

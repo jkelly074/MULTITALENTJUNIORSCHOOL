@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gal_classroom",
+    "title": "A morning in Lower Primary",
+    "category": "Learning",
+    "image": "/assets/gallery/learning.svg",
+    "alt": "Illustration of a bright classroom with a teacher and young learners"
+  },
+  {
+    "id": "gal_reading",
+    "title": "Story time in the library",
+    "category": "Learning",
+    "image": "/assets/gallery/reading.svg",
+    "alt": "Illustration of children reading books in a cosy library corner"
+  },
+  {
+    "id": "gal_science",
+    "title": "Hands-on science",
+    "category": "Learning",
+    "image": "/assets/gallery/science.svg",
+    "alt": "Illustration of learners doing a science experiment with beakers"
+  },
+  {
+    "id": "gal_ict",
+    "title": "Coding club",
+    "category": "Learning",
+    "image": "/assets/gallery/ict.svg",
+    "alt": "Illustration of children learning on computers"
+  },
+  {
+    "id": "gal_sports",
+    "title": "Sports day champions",
+    "category": "Sports",
+    "image": "/assets/gallery/sports.svg",
+    "alt": "Illustration of children playing football and running races"
+  },
+  {
+    "id": "gal_music",
+    "title": "Music festival rehearsals",
+    "category": "Arts",
+    "image": "/assets/gallery/music.svg",
+    "alt": "Illustration of children singing and playing drums"
+  },
+  {
+    "id": "gal_art",
+    "title": "Art and craft afternoon",
+    "category": "Arts",
+    "image": "/assets/gallery/art.svg",
+    "alt": "Illustration of children painting at an easel"
+  },
+  {
+    "id": "gal_graduation",
+    "title": "Graduation day",
+    "category": "Arts",
+    "image": "/assets/gallery/graduation.svg",
+    "alt": "Illustration of proud learners in graduation caps"
+  },
+  {
+    "id": "gal_campus",
+    "title": "Our green campus",
+    "category": "Campus",
+    "image": "/assets/gallery/campus.svg",
+    "alt": "Illustration of the school buildings surrounded by trees"
+  },
+  {
+    "id": "gal_garden",
+    "title": "The school garden project",
+    "category": "Campus",
+    "image": "/assets/gallery/garden.svg",
+    "alt": "Illustration of children watering plants in a school garden"
+  }
+]

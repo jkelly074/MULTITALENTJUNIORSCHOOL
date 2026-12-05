@@ -1,0 +1,42 @@
+[
+  {
+    "id": "event_end_term_2026",
+    "title": "End of Term Three & Prize Giving Day",
+    "date": "2026-12-11",
+    "time": "8:30 am – 1:00 pm",
+    "location": "School grounds",
+    "description": "Celebrate the achievements of our learners with awards, performances and a shared lunch. Parents and guardians are warmly welcome."
+  },
+  {
+    "id": "event_term_one_2027",
+    "title": "Term One opens",
+    "date": "2027-02-01",
+    "time": "7:30 am",
+    "location": "All classes",
+    "description": "First day of the 2027 academic year. New learners should arrive with a parent or guardian for a short welcome meeting."
+  },
+  {
+    "id": "event_open_day_2027",
+    "title": "Open Day & Science Fair",
+    "date": "2027-02-20",
+    "time": "9:00 am – 2:00 pm",
+    "location": "Science laboratory & main hall",
+    "description": "Tour the school, meet our teachers and see learner projects in science, coding and art. Refreshments provided."
+  },
+  {
+    "id": "event_sports_gala_2027",
+    "title": "Inter-house Sports Gala",
+    "date": "2027-03-13",
+    "time": "8:00 am – 4:00 pm",
+    "location": "Iganga playground",
+    "description": "A full day of athletics, football and netball as our four houses compete for the champions' trophy."
+  },
+  {
+    "id": "event_easter_concert_2027",
+    "title": "Easter Concert",
+    "date": "2027-04-02",
+    "time": "4:00 pm – 6:00 pm",
+    "location": "School hall",
+    "description": "An evening of music, drama and dance prepared by our creative arts department."
+  }
+]

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of the Multitalent school buildings surrounded by trees">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6ea"/>
+      <stop offset="1" stop-color="#eef7ea"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf4e2"/>
+      <stop offset="1" stop-color="#efe0c4"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cb98e"/>
+      <stop offset="1" stop-color="#3f9568"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8563f"/>
+      <stop offset="1" stop-color="#8a3a29"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="688" cy="84" r="46" fill="#f3b744"/>
+  <g fill="#fffdf7" opacity=".85">
+    <ellipse cx="140" cy="94" rx="58" ry="22"/>
+    <ellipse cx="186" cy="84" rx="40" ry="17"/>
+    <ellipse cx="520" cy="70" rx="46" ry="17"/>
+  </g>
+
+  <!-- background hills -->
+  <path d="M0 330c80-50 160-50 240 0s160 50 240 0 160-50 240 0 80 30 80 20v70H0z" fill="#a7d2ac"/>
+  <path d="M0 370c100-36 200-26 300 10s200 36 300 0 150-30 200-10v80H0z" fill="#7cb98e"/>
+
+  <!-- trees left -->
+  <g transform="translate(80 330)">
+    <rect x="-10" y="0" width="20" height="110" fill="#7c4e2b"/>
+    <circle cx="0" cy="-20" r="64" fill="#2f8a63"/>
+    <circle cx="-42" cy="10" r="40" fill="#3f9a6d"/>
+    <circle cx="44" cy="4" r="44" fill="#267a57"/>
+  </g>
+  <g transform="translate(714 360)">
+    <rect x="-8" y="0" width="16" height="90" fill="#7c4e2b"/>
+    <circle cx="0" cy="-16" r="52" fill="#2f8a63"/>
+    <circle cx="-34" cy="8" r="32" fill="#3f9a6d"/>
+    <circle cx="34" cy="4" r="36" fill="#267a57"/>
+  </g>
+
+  <!-- main building -->
+  <g>
+    <!-- roof -->
+    <path d="M110 250l290-94 290 94z" fill="url(#roof)"/>
+    <path d="M110 250h580v26H110z" fill="#6d2f22"/>
+    <!-- walls -->
+    <rect x="140" y="272" width="520" height="176" fill="url(#wall)"/>
+    <rect x="140" y="272" width="520" height="18" fill="#e5d2b0"/>
+    <!-- sign -->
+    <g transform="translate(400 306)">
+      <rect x="-170" y="-34" width="340" height="70" rx="10" fill="#0f4f52"/>
+      <text x="0" y="-2" text-anchor="middle" font-family="Trebuchet MS, Verdana, sans-serif" font-size="27" font-weight="bold" fill="#fdf4e2" letter-spacing="1">MULTITALENT</text>
+      <text x="0" y="24" text-anchor="middle" font-family="Trebuchet MS, Verdana, sans-serif" font-size="15" font-weight="bold" fill="#f3b744" letter-spacing="4">JUNIOR SCHOOL</text>
+    </g>
+    <!-- windows -->
+    <g fill="#bfe6ea" stroke="#c9975b" stroke-width="5">
+      <rect x="170" y="356" width="78" height="70" rx="6"/>
+      <rect x="290" y="356" width="78" height="70" rx="6"/>
+      <rect x="432" y="356" width="78" height="70" rx="6"/>
+      <rect x="552" y="356" width="78" height="70" rx="6"/>
+    </g>
+    <g stroke="#c9975b" stroke-width="4">
+      <path d="M209 358v66M172 391h74M329 358v66M292 391h74M471 358v66M434 391h74M591 358v66M554 391h74"/>
+    </g>
+    <!-- door -->
+    <g>
+      <rect x="358" y="352" width="84" height="96" rx="6" fill="#8a5a32"/>
+      <rect x="366" y="360" width="30" height="38" rx="3" fill="#bfe6ea"/>
+      <rect x="404" y="360" width="30" height="38" rx="3" fill="#bfe6ea"/>
+      <circle cx="398" cy="408" r="3" fill="#f3b744"/>
+      <circle cx="410" cy="408" r="3" fill="#f3b744"/>
+    </g>
+    <!-- steps -->
+    <rect x="342" y="448" width="116" height="10" rx="4" fill="#c9975b"/>
+    <rect x="330" y="458" width="140" height="10" rx="4" fill="#b07b45"/>
+  </g>
+
+  <!-- side block -->
+  <g>
+    <path d="M60 300l86-40 86 40z" fill="#a34a36"/>
+    <rect x="76" y="300" width="140" height="110" fill="#f6e9d2"/>
+    <rect x="100" y="326" width="38" height="38" rx="4" fill="#bfe6ea" stroke="#c9975b" stroke-width="4"/>
+    <rect x="154" y="326" width="38" height="38" rx="4" fill="#bfe6ea" stroke="#c9975b" stroke-width="4"/>
+    <rect x="120" y="378" width="52" height="32" rx="4" fill="#8a5a32"/>
+  </g>
+
+  <!-- flag pole -->
+  <g transform="translate(688 260)">
+    <rect x="-3" y="0" width="6" height="220" fill="#9aa5a5"/>
+    <path d="M3 8h74v20H3z" fill="#1b1b1b"/>
+    <path d="M3 28h74v20H3z" fill="#f3b744"/>
+    <path d="M3 48h74v20H3z" fill="#d6403a"/>
+    <path d="M3 8h74v60H3z" fill="none" stroke="#fdf4e2" stroke-width="2"/>
+    <circle cx="40" cy="38" r="12" fill="#fdf4e2"/>
+  </g>
+
+  <!-- ground -->
+  <rect y="468" width="800" height="132" fill="url(#grass)"/>
+  <path d="M0 500c130-16 260-16 390 0s270 16 410 0v100H0z" fill="#5aa87a" opacity=".7"/>
+
+  <!-- path -->
+  <path d="M340 468h120l80 132H250z" fill="#e7d3ae"/>
+  <path d="M340 468h120l12 24H328z" fill="#d9c098"/>
+
+  <!-- children walking -->
+  <g transform="translate(370 452) scale(.7)">
+    <circle cx="0" cy="0" r="28" fill="#5c3a26"/>
+    <path d="M-28-4c0-18 12-30 28-30s28 12 28 30c-7-6-17-9-28-9s-21 3-28 9z" fill="#1e1613"/>
+    <path d="M0 27c25 0 35 19 35 44v20h-70V71c0-25 10-44 35-44z" fill="#1b7a5d"/>
+    <path d="M-14 90v34M14 90v34" stroke="#0c2b2e" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-33 56c-12 8-16 20-16 32M33 56c12 8 16 20 16 32" stroke="#1b7a5d" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <rect x="-20" y="64" width="40" height="34" rx="5" fill="#f3b744"/>
+  </g>
+  <g transform="translate(448 460) scale(.64)">
+    <circle cx="0" cy="0" r="28" fill="#c48a63"/>
+    <path d="M-28-4c0-18 12-30 28-30s28 12 28 30c-7-6-17-9-28-9s-21 3-28 9z" fill="#3d271a"/>
+    <path d="M0 27c25 0 35 19 35 44v20h-70V71c0-25 10-44 35-44z" fill="#e57a5b"/>
+    <path d="M-14 90v34M14 90v34" stroke="#0c2b2e" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-33 56c-12 8-16 20-16 32M33 56c12 8 16 20 16 32" stroke="#e57a5b" stroke-width="12" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- bushes and flowers -->
+  <g>
+    <circle cx="180" cy="500" r="22" fill="#3f9568"/>
+    <circle cx="206" cy="506" r="16" fill="#2f8a63"/>
+    <circle cx="620" cy="506" r="20" fill="#3f9568"/>
+    <circle cx="646" cy="512" r="15" fill="#2f8a63"/>
+    <circle cx="150" cy="520" r="5" fill="#f3b744"/>
+    <circle cx="168" cy="514" r="4" fill="#e57a5b"/>
+    <circle cx="600" cy="524" r="5" fill="#e57a5b"/>
+    <circle cx="668" cy="520" r="4" fill="#f3b744"/>
+  </g>
+</svg>

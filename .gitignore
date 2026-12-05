@@ -1,0 +1,5 @@
+node_modules/
+backend/data/.session-secret
+backend/data/users.json
+backend/data/*.tmp
+.DS_Store

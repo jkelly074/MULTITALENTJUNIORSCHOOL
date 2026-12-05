@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of children learning on computers in the ICT lab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7eef7"/>
+      <stop offset="1" stop-color="#d3e0ef"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f4f52"/>
+      <stop offset="1" stop-color="#0b3234"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="470" width="800" height="130" fill="#b8c9dc"/>
+  <g opacity=".28" stroke="#9db3c9" stroke-width="3">
+    <path d="M0 510h800M0 550h800M140 478v122M400 478v122M660 478v122"/>
+  </g>
+
+  <!-- window -->
+  <g>
+    <rect x="594" y="54" width="150" height="170" rx="10" fill="#fffdf7" stroke="#9db3c9" stroke-width="9"/>
+    <rect x="606" y="66" width="126" height="146" rx="4" fill="#cfe9ea"/>
+    <circle cx="694" cy="106" r="17" fill="#f3b744"/>
+    <path d="M606 178c18-22 36-22 54 0s36 22 54 0v34H606z" fill="#8cc7a2"/>
+    <path d="M669 66v146M606 150h126" stroke="#fffdf7" stroke-width="6"/>
+  </g>
+
+  <!-- wall code poster -->
+  <g transform="translate(68 62)">
+    <rect width="210" height="138" rx="10" fill="#fffdf7" stroke="#9db3c9" stroke-width="5"/>
+    <text x="22" y="42" font-family="Consolas, monospace" font-size="20" fill="#1b7a5d">&lt;/&gt; code</text>
+    <path d="M24 66h140M24 86h110M24 106h156" stroke="#c7d6e6" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="178" cy="28" r="10" fill="#f3b744"/>
+  </g>
+
+  <!-- robot -->
+  <g transform="translate(366 156)">
+    <rect x="-30" y="-16" width="60" height="50" rx="12" fill="#fdf4e2" stroke="#0f4f52" stroke-width="4"/>
+    <circle cx="-11" cy="8" r="5" fill="#0f4f52"/>
+    <circle cx="11" cy="8" r="5" fill="#0f4f52"/>
+    <path d="M-9 22c6 5 12 5 18 0" stroke="#e57a5b" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M0-16v-16" stroke="#0f4f52" stroke-width="3"/>
+    <circle cx="0" cy="-36" r="6" fill="#f3b744"/>
+    <rect x="-44" y="34" width="88" height="50" rx="10" fill="#8fd2b6" stroke="#0f4f52" stroke-width="4"/>
+    <path d="M-26 50h52M-26 66h32" stroke="#0f4f52" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-44 44h-16M44 44h16" stroke="#0f4f52" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="-60" cy="44" r="6" fill="#e57a5b"/>
+    <circle cx="60" cy="44" r="6" fill="#e57a5b"/>
+  </g>
+
+  <!-- desks -->
+  <g>
+    <rect x="56" y="382" width="300" height="22" rx="7" fill="#a8713c"/>
+    <rect x="80" y="404" width="14" height="132" fill="#7c4e2b"/>
+    <rect x="318" y="404" width="14" height="132" fill="#7c4e2b"/>
+    <rect x="430" y="382" width="300" height="22" rx="7" fill="#a8713c"/>
+    <rect x="454" y="404" width="14" height="132" fill="#7c4e2b"/>
+    <rect x="692" y="404" width="14" height="132" fill="#7c4e2b"/>
+  </g>
+
+  <!-- monitor left -->
+  <g transform="translate(118 268)">
+    <rect width="180" height="112" rx="10" fill="#0c2b2e"/>
+    <rect x="7" y="7" width="166" height="92" rx="5" fill="url(#screen)"/>
+    <path d="M28 34l-12 12 12 12M64 76l24-56M104 32l-10 10 10 10" stroke="#8fd2b6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="140" cy="56" r="14" fill="#f3b744"/>
+    <rect x="74" y="112" width="32" height="20" fill="#0c2b2e"/>
+    <rect x="42" y="132" width="96" height="10" rx="5" fill="#0c2b2e"/>
+    <rect x="28" y="144" width="124" height="8" rx="4" fill="#1b3c40"/>
+  </g>
+
+  <!-- monitor right -->
+  <g transform="translate(494 276)">
+    <rect width="174" height="108" rx="10" fill="#0c2b2e"/>
+    <rect x="7" y="7" width="160" height="88" rx="5" fill="url(#screen)"/>
+    <text x="22" y="40" font-family="Consolas, monospace" font-size="17" fill="#f3b744">if (play) {</text>
+    <text x="32" y="62" font-family="Consolas, monospace" font-size="17" fill="#8fd2b6">learn();</text>
+    <text x="22" y="84" font-family="Consolas, monospace" font-size="17" fill="#fdf4e2">}</text>
+    <rect x="69" y="108" width="34" height="20" fill="#0c2b2e"/>
+    <rect x="38" y="128" width="98" height="10" rx="5" fill="#0c2b2e"/>
+  </g>
+
+  <!-- child on left chair -->
+  <g transform="translate(160 360)">
+    <circle cx="0" cy="0" r="32" fill="#5c3a26"/>
+    <path d="M-33-4c0-22 15-35 33-35s33 13 33 35c-8-7-20-11-33-11s-25 4-33 11z" fill="#1e1613"/>
+    <path d="M-24 30h48v34h-48z" fill="#f3b744"/>
+    <path d="M-40 62c-10 26 0 48 26 52M40 62c10 26 0 48-26 52" stroke="#f3b744" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <rect x="-34" y="96" width="68" height="40" rx="8" fill="#0f4f52"/>
+    <rect x="-50" y="130" width="100" height="14" rx="7" fill="#0c2b2e"/>
+    <rect x="-24" y="144" width="12" height="52" fill="#0c2b2e"/>
+    <rect x="12" y="144" width="12" height="52" fill="#0c2b2e"/>
+  </g>
+
+  <!-- child on right -->
+  <g transform="translate(522 366)">
+    <circle cx="0" cy="0" r="31" fill="#c48a63"/>
+    <path d="M-32-3c0-21 14-34 32-34s32 13 32 34c-8-7-19-10-32-10s-24 3-32 10z" fill="#3d271a"/>
+    <path d="M-8-29c21-3 33 7 36 26-10-5-13 1-22-1s-14-11-14-25z" fill="#3d271a"/>
+    <path d="M-24 29h48v34h-48z" fill="#e57a5b"/>
+    <path d="M-40 60c-10 26 0 48 26 52M40 60c10 26 0 48-26 52" stroke="#e57a5b" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <rect x="-32" y="94" width="64" height="40" rx="8" fill="#0f4f52"/>
+    <rect x="-48" y="128" width="96" height="14" rx="7" fill="#0c2b2e"/>
+    <rect x="-22" y="142" width="12" height="50" fill="#0c2b2e"/>
+    <rect x="10" y="142" width="12" height="50" fill="#0c2b2e"/>
+  </g>
+
+  <!-- floating icons -->
+  <g opacity=".7">
+    <rect x="632" y="270" width="42" height="42" rx="10" fill="#fffdf7" stroke="#9db3c9" stroke-width="3" transform="rotate(10 653 291)"/>
+    <path d="M642 284h16M642 292h20M642 300h12" stroke="#8fd2b6" stroke-width="3" stroke-linecap="round" transform="rotate(10 653 291)"/>
+    <circle cx="300" cy="140" r="14" fill="#f3b744" opacity=".6"/>
+    <circle cx="338" cy="112" r="7" fill="#e57a5b" opacity=".6"/>
+  </g>
+</svg>

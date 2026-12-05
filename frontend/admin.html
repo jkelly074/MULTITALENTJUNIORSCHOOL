@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff Portal — Multitalent Junior School Iganga</title>
+  <meta name="description" content="Secure staff portal for Multitalent Junior School Iganga: manage admissions applications, messages and school news.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/assets/logo.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=3">
+  <link rel="stylesheet" href="/css/admin.css">
+  <script src="/js/boot.js"></script>
+</head>
+<body class="admin-body" data-page="admin">
+
+  <!-- ==================== Sign in ==================== -->
+  <div class="admin-login" id="login-view">
+    <div class="admin-login-card">
+      <a class="brand admin-login-brand" href="/" aria-label="Multitalent Junior School Iganga — home">
+        <img class="brand-logo" src="/assets/logo.svg?v=2" alt="" width="50" height="50">
+        <span class="brand-text">
+          <strong>Multitalent</strong>
+          <span>Junior School · Iganga</span>
+        </span>
+      </a>
+
+      <p class="eyebrow">Staff portal</p>
+      <h1>Welcome back.</h1>
+      <p class="admin-login-lead">Sign in to manage admissions applications, messages and news articles.</p>
+
+      <div class="form-status" id="login-status" role="alert" aria-live="polite"></div>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" autocomplete="username" placeholder="admin" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" name="password" autocomplete="current-password" placeholder="Your password" required>
+            <button class="password-toggle" type="button" id="password-toggle" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit" id="login-submit">Sign in</button>
+      </form>
+
+      <p class="admin-login-note">
+        Forgot your password? Contact the school ICT office.
+        <br><a href="/">← Back to the school website</a>
+      </p>
+    </div>
+    <p class="admin-login-footer">© <span data-year>2026</span> Multitalent Junior School Iganga</p>
+  </div>
+
+  <!-- ==================== Dashboard ==================== -->
+  <div class="admin-shell" id="admin-app" hidden>
+    <aside class="admin-sidebar">
+      <a class="brand admin-brand" href="/" aria-label="Multitalent Junior School Iganga — home">
+        <img class="brand-logo" src="/assets/logo.svg?v=2" alt="" width="50" height="50">
+        <span class="brand-text">
+          <strong>Multitalent</strong>
+          <span>Staff portal</span>
+        </span>
+      </a>
+
+      <nav class="admin-nav" aria-label="Portal sections">
+        <button class="admin-nav-btn is-active" type="button" data-view="overview" data-title="Overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          Overview
+        </button>
+        <button class="admin-nav-btn" type="button" data-view="applications" data-title="Applications">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>
+          Applications
+          <span class="admin-badge" id="nav-applications-badge" hidden>0</span>
+        </button>
+        <button class="admin-nav-btn" type="button" data-view="messages" data-title="Messages">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          Messages
+          <span class="admin-badge" id="nav-messages-badge" hidden>0</span>
+        </button>
+        <button class="admin-nav-btn" type="button" data-view="news" data-title="News">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg>
+          News
+        </button>
+      </nav>
+
+      <div class="admin-sidebar-footer">
+        <div class="admin-user">
+          <span class="admin-user-avatar" id="user-avatar" aria-hidden="true">A</span>
+          <div>
+            <strong id="user-name">Administrator</strong>
+            <span id="user-role">School Administrator</span>
+          </div>
+        </div>
+        <a class="admin-back-link" href="/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+          View website
+        </a>
+        <button class="admin-logout" type="button" id="logout-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+          Sign out
+        </button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div>
+          <p class="admin-topbar-eyebrow">Staff portal</p>
+          <h1 id="view-title">Overview</h1>
+        </div>
+        <div class="admin-topbar-actions">
+          <button class="admin-icon-btn" type="button" id="refresh-btn" title="Refresh data" aria-label="Refresh data">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+            <span>Refresh</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Overview -->
+      <section class="admin-view" id="view-overview" aria-labelledby="view-title">
+        <div class="admin-stats" id="overview-stats">
+          <article class="admin-stat admin-stat--green">
+            <div>
+              <span class="admin-stat-label">Applications</span>
+              <strong data-stat="applications">–</strong>
+              <span class="admin-stat-note"><span data-stat="newApplications">0</span> awaiting review</span>
+            </div>
+            <span class="admin-stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            </span>
+          </article>
+          <article class="admin-stat admin-stat--gold">
+            <div>
+              <span class="admin-stat-label">Admitted</span>
+              <strong data-stat="admitted">–</strong>
+              <span class="admin-stat-note">confirmed learners</span>
+            </div>
+            <span class="admin-stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+          </article>
+          <article class="admin-stat admin-stat--coral">
+            <div>
+              <span class="admin-stat-label">Messages</span>
+              <strong data-stat="messages">–</strong>
+              <span class="admin-stat-note"><span data-stat="unreadMessages">0</span> unread</span>
+            </div>
+            <span class="admin-stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </span>
+          </article>
+          <article class="admin-stat admin-stat--teal">
+            <div>
+              <span class="admin-stat-label">News articles</span>
+              <strong data-stat="news">–</strong>
+              <span class="admin-stat-note">published stories</span>
+            </div>
+            <span class="admin-stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Z"/><path d="M18 14h-8M15 18h-5"/></svg>
+            </span>
+          </article>
+        </div>
+
+        <div class="admin-panel-grid">
+          <section class="admin-panel">
+            <div class="admin-panel-head">
+              <h2>Recent applications</h2>
+              <button class="admin-text-btn" type="button" data-goto="applications">View all</button>
+            </div>
+            <div id="overview-applications" class="admin-mini-list">
+              <p class="admin-muted">Loading…</p>
+            </div>
+          </section>
+          <section class="admin-panel">
+            <div class="admin-panel-head">
+              <h2>Recent messages</h2>
+              <button class="admin-text-btn" type="button" data-goto="messages">View all</button>
+            </div>
+            <div id="overview-messages" class="admin-mini-list">
+              <p class="admin-muted">Loading…</p>
+            </div>
+          </section>
+        </div>
+
+        <section class="admin-panel admin-panel--note">
+          <h2>Quick tips</h2>
+          <ul class="admin-tip-list">
+            <li>Applications arrive through the website and appear here immediately.</li>
+            <li>Update an application's status as it moves through review, interview and admission.</li>
+            <li>Mark messages as read once you have replied, so unread counts stay accurate.</li>
+            <li>News articles appear on the public News page as soon as they are saved.</li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- Applications -->
+      <section class="admin-view" id="view-applications" hidden>
+        <div class="admin-toolbar">
+          <div class="admin-filter">
+            <label for="application-filter" class="sr-only">Filter by status</label>
+            <select id="application-filter">
+              <option value="all">All applications</option>
+              <option value="new">New</option>
+              <option value="reviewing">Reviewing</option>
+              <option value="admitted">Admitted</option>
+              <option value="declined">Declined</option>
+            </select>
+          </div>
+          <p class="admin-count" id="applications-count" aria-live="polite">Loading…</p>
+        </div>
+
+        <div class="admin-panel admin-panel--flush">
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th scope="col">Child</th>
+                  <th scope="col">Class</th>
+                  <th scope="col">Parent / guardian</th>
+                  <th scope="col">Received</th>
+                  <th scope="col">Status</th>
+                  <th scope="col"><span class="sr-only">Actions</span></th>
+                </tr>
+              </thead>
+              <tbody id="applications-body">
+                <tr><td colspan="6" class="admin-table-empty">Loading applications…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Messages -->
+      <section class="admin-view" id="view-messages" hidden>
+        <div class="admin-toolbar">
+          <div class="admin-filter">
+            <label for="message-filter" class="sr-only">Filter messages</label>
+            <select id="message-filter">
+              <option value="all">All messages</option>
+              <option value="unread">Unread only</option>
+              <option value="read">Read</option>
+            </select>
+          </div>
+          <p class="admin-count" id="messages-count" aria-live="polite">Loading…</p>
+        </div>
+        <div class="admin-message-list" id="messages-list">
+          <p class="admin-muted">Loading messages…</p>
+        </div>
+      </section>
+
+      <!-- News -->
+      <section class="admin-view" id="view-news" hidden>
+        <div class="admin-toolbar">
+          <p class="admin-count" id="news-count" aria-live="polite">Loading articles…</p>
+          <button class="btn btn-primary" type="button" id="new-article-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            New article
+          </button>
+        </div>
+        <div class="admin-news-list" id="admin-news-list">
+          <p class="admin-muted">Loading articles…</p>
+        </div>
+      </section>
+
+      <footer class="admin-footer">
+        <p>Multitalent Junior School Iganga · Staff portal</p>
+        <p>Signed in as <span id="footer-user">Administrator</span></p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Article dialog -->
+  <dialog class="admin-dialog" id="news-dialog" aria-labelledby="news-dialog-title">
+    <form id="news-form" novalidate>
+      <div class="admin-dialog-head">
+        <div>
+          <p class="admin-topbar-eyebrow">News article</p>
+          <h2 id="news-dialog-title">New article</h2>
+        </div>
+        <button class="dialog-close" type="button" id="news-cancel-x" aria-label="Close dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="admin-dialog-body">
+        <div class="form-status" id="news-status" role="alert" aria-live="polite"></div>
+        <input type="hidden" id="news-id" name="id">
+
+        <div class="form-grid">
+          <div class="field field--full">
+            <label for="news-title">Title <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="news-title" name="title" maxlength="140" placeholder="e.g. Our choir wins at the district festival" required>
+          </div>
+
+          <div class="field">
+            <label for="news-category">Category <span class="req" aria-hidden="true">*</span></label>
+            <select id="news-category" name="category" required>
+              <option value="">Select a category…</option>
+              <option value="School News">School News</option>
+              <option value="Academics">Academics</option>
+              <option value="Sports">Sports</option>
+              <option value="Arts &amp; Culture">Arts &amp; Culture</option>
+              <option value="Community">Community</option>
+              <option value="Announcements">Announcements</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="news-date">Publish date</label>
+            <input type="date" id="news-date" name="publishedAt">
+          </div>
+
+          <div class="field field--full">
+            <label for="news-summary">Summary <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="news-summary" name="summary" maxlength="280" rows="2" placeholder="One or two sentences shown on the news cards." required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="news-author">Author</label>
+            <input type="text" id="news-author" name="author" maxlength="80" placeholder="e.g. School Office">
+          </div>
+
+          <div class="field">
+            <label for="news-image">Image</label>
+            <select id="news-image" name="image">
+              <option value="">No image</option>
+              <option value="/assets/gallery/campus.svg">Campus</option>
+              <option value="/assets/gallery/learning.svg">Learning</option>
+              <option value="/assets/gallery/reading.svg">Reading</option>
+              <option value="/assets/gallery/science.svg">Science</option>
+              <option value="/assets/gallery/ict.svg">ICT &amp; coding</option>
+              <option value="/assets/gallery/sports.svg">Sports</option>
+              <option value="/assets/gallery/music.svg">Music</option>
+              <option value="/assets/gallery/art.svg">Art</option>
+              <option value="/assets/gallery/graduation.svg">Graduation</option>
+              <option value="/assets/gallery/garden.svg">Garden</option>
+            </select>
+          </div>
+
+          <div class="field field--full">
+            <label for="news-body">Article body <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="news-body" name="body" rows="9" placeholder="Write the article here. Separate paragraphs with a blank line." required></textarea>
+            <p class="hint">Separate paragraphs with a blank line.</p>
+          </div>
+
+          <div class="field field--full">
+            <label class="checkbox" for="news-featured">
+              <input type="checkbox" id="news-featured" name="featured">
+              <span>Feature this article at the top of the News page</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="admin-dialog-foot">
+        <p class="form-note">Changes appear on the public website immediately.</p>
+        <div class="admin-dialog-actions">
+          <button class="btn btn-outline" type="button" id="news-cancel">Cancel</button>
+          <button class="btn btn-primary" type="submit" id="news-save">Save article</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of children playing football and running races on sports day">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6ea"/>
+      <stop offset="1" stop-color="#eaf6e9"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fb57f"/>
+      <stop offset="1" stop-color="#2f8a5f"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e08a63"/>
+      <stop offset="1" stop-color="#c96f4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="690" cy="94" r="52" fill="#f3b744"/>
+  <circle cx="690" cy="94" r="70" fill="#f3b744" opacity=".18"/>
+  <g fill="#fffdf7" opacity=".8">
+    <ellipse cx="150" cy="96" rx="56" ry="22"/>
+    <ellipse cx="196" cy="88" rx="40" ry="18"/>
+    <ellipse cx="472" cy="70" rx="48" ry="18"/>
+    <ellipse cx="516" cy="76" rx="32" ry="14"/>
+  </g>
+
+  <!-- distant hills -->
+  <path d="M0 260c70-60 140-60 210 0s140 60 210 0 140-60 210 0 110 44 170 20v60H0z" fill="#9ccfa8"/>
+  <path d="M0 300c90-40 170-30 250 10s180 40 260 0 190-50 290 0v60H0z" fill="#7cb98e"/>
+
+  <!-- grass and track -->
+  <rect y="330" width="800" height="270" fill="url(#grass)"/>
+  <path d="M0 470c120-20 260-20 400 0s280 20 400 0v130H0z" fill="url(#track)"/>
+  <path d="M0 500c120-18 260-18 400 0s280 18 400 0M0 540c120-18 260-18 400 0s280 18 400 0" stroke="#fdf4e2" stroke-width="4" fill="none" opacity=".7"/>
+  <g fill="#2f8a5f" opacity=".7">
+    <path d="M20 360c10-20 12-40 6-58 16 16 18 40 10 58zM760 380c10-20 12-40 6-58 16 16 18 40 10 58z"/>
+  </g>
+
+  <!-- bunting -->
+  <path d="M40 120c130 60 260 60 390 0s260-60 330 8" stroke="#0f4f52" stroke-width="3" fill="none"/>
+  <g>
+    <path d="M120 156l14 30 16-28z" fill="#e57a5b"/>
+    <path d="M190 176l14 30 16-28z" fill="#f3b744"/>
+    <path d="M260 188l14 30 16-28z" fill="#8fd2b6"/>
+    <path d="M330 192l14 30 16-28z" fill="#fdf4e2"/>
+    <path d="M400 186l14 30 16-28z" fill="#e57a5b"/>
+    <path d="M470 172l14 30 16-28z" fill="#f3b744"/>
+    <path d="M540 152l14 30 16-28z" fill="#8fd2b6"/>
+    <path d="M610 130l14 30 16-28z" fill="#fdf4e2"/>
+  </g>
+
+  <!-- goal -->
+  <g transform="translate(628 300)">
+    <rect x="0" y="0" width="132" height="96" rx="4" fill="none" stroke="#fdf4e2" stroke-width="7"/>
+    <path d="M0 24h132M0 48h132M0 72h132M24 0v96M48 0v96M72 0v96M96 0v96" stroke="#fdf4e2" stroke-width="2" opacity=".5"/>
+  </g>
+
+  <!-- running child 1 -->
+  <g transform="translate(180 300)">
+    <circle cx="0" cy="0" r="31" fill="#5c3a26"/>
+    <path d="M-32-4c0-22 14-34 32-34s32 12 32 34c-8-7-19-10-32-10s-24 3-32 10z" fill="#1e1613"/>
+    <path d="M-2 30c26 4 38 22 36 46l-8 18-62-16 8-22c4-16 12-28 26-26z" fill="#f3b744"/>
+    <path d="M-22 82c-24 10-42 2-52-14M30 74c16 20 38 18 48 4" stroke="#8d5a3b" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M-12 96c-14 20-34 24-44 18M12 96c18 16 38 14 46 22" stroke="#0c2b2e" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M24 34c20 8 36 6 46-6" stroke="#f3b744" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M-30 46c-22-2-36-12-42-26" stroke="#f3b744" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <circle cx="0" cy="0" r="31" fill="none"/>
+  </g>
+
+  <!-- football -->
+  <g transform="translate(390 420)">
+    <circle r="30" fill="#fffdf7" stroke="#0c2b2e" stroke-width="3"/>
+    <path d="M0-12l11 8-4 13h-14l-4-13z" fill="#0c2b2e"/>
+    <path d="M0-30v18M-30-6l16 8M30-6L14 2M-18 28L-7 9M18 28L7 9" stroke="#0c2b2e" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- child kicking football -->
+  <g transform="translate(336 330)">
+    <circle cx="0" cy="0" r="28" fill="#8d5a3b"/>
+    <path d="M-29-3c0-20 13-31 29-31s29 11 29 31c-7-6-17-9-29-9s-22 3-29 9z" fill="#241a17"/>
+    <path d="M-22 28c22 0 34 16 34 40v22h-60V68c0-24 8-40 26-40z" fill="#1b7a5d"/>
+    <path d="M-30 60c-20 2-34 14-40 30M34 62c16 8 24 22 24 38" stroke="#1b7a5d" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M-8 88c-8 22-24 30-38 24M14 88c12 18 30 20 40 34" stroke="#0c2b2e" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M-24 40c-16 6-28 4-38-4" stroke="#1b7a5d" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M-58 36c-8 4-12 10-12 16" stroke="#8d5a3b" stroke-width="11" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- child running with flag -->
+  <g transform="translate(700 280)">
+    <circle cx="0" cy="0" r="27" fill="#c48a63"/>
+    <path d="M-28-3c0-19 12-30 28-30s28 11 28 30c-7-6-17-9-28-9s-21 3-28 9z" fill="#3d271a"/>
+    <path d="M-20 28c20 2 30 16 30 38v20h-54V66c0-22 6-40 24-38z" fill="#e57a5b"/>
+    <path d="M-28 58c-18 4-30 16-34 30M30 60c14 10 18 24 16 38" stroke="#e57a5b" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M-6 86c-10 18-26 22-38 18M12 86c14 14 30 16 40 28" stroke="#0c2b2e" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M26 42l60-30v42l-60-6z" fill="#f3b744"/>
+    <path d="M26 42v48" stroke="#8a5a32" stroke-width="4"/>
+  </g>
+
+  <!-- two cheerleaders -->
+  <g transform="translate(64 350)">
+    <circle cx="0" cy="0" r="24" fill="#6b442d"/>
+    <path d="M-25-3c0-17 11-27 25-27s25 10 25 27c-6-5-15-8-25-8s-19 3-25 8z" fill="#241a17"/>
+    <path d="M-18 24c18 0 26 12 26 32v16h-48V56c0-20 8-32 22-32z" fill="#fdf4e2"/>
+    <path d="M-24 48c-14 0-24-10-26-24M24 48c14 0 24-10 26-24" stroke="#fdf4e2" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M-14 70l-8 26M14 70l8 26" stroke="#0c2b2e" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="-24" cy="20" r="5" fill="#f3b744"/>
+    <circle cx="24" cy="20" r="5" fill="#e57a5b"/>
+  </g>
+
+  <!-- confetti -->
+  <g opacity=".7">
+    <rect x="300" y="220" width="7" height="12" fill="#e57a5b" transform="rotate(20 303 226)"/>
+    <rect x="440" y="250" width="7" height="12" fill="#f3b744" transform="rotate(-30 443 256)"/>
+    <rect x="520" y="200" width="7" height="12" fill="#8fd2b6" transform="rotate(45 523 206)"/>
+    <circle cx="250" cy="240" r="4" fill="#fffdf7"/>
+    <circle cx="580" cy="260" r="4" fill="#fffdf7"/>
+  </g>
+</svg>

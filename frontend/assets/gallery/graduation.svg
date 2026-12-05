@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of proud learners in graduation caps celebrating">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f4f52"/>
+      <stop offset="1" stop-color="#072b2d"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8713c"/>
+      <stop offset="1" stop-color="#6d4426"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g opacity=".25" stroke="#8fd2b6" stroke-width="2">
+    <path d="M0 140h800M0 260h800M0 380h800M0 500h800"/>
+    <path d="M140 0v600M300 0v600M500 0v600M660 0v600"/>
+  </g>
+  <circle cx="400" cy="240" r="210" fill="#f3b744" opacity=".07"/>
+  <circle cx="400" cy="240" r="150" fill="#f3b744" opacity=".07"/>
+
+  <!-- banner -->
+  <g transform="translate(400 84)">
+    <path d="M-220 0h440v88h-440z" fill="#fdf4e2"/>
+    <path d="M-220 0l-36 44 36 44zM220 0l36 44-36 44z" fill="#e57a5b"/>
+    <text x="0" y="42" text-anchor="middle" font-family="Trebuchet MS, Verdana, sans-serif" font-size="26" font-weight="bold" fill="#0f4f52">WELL DONE,</text>
+    <text x="0" y="72" text-anchor="middle" font-family="Trebuchet MS, Verdana, sans-serif" font-size="22" font-weight="bold" fill="#1b7a5d">CLASS OF 2026</text>
+  </g>
+
+  <!-- confetti -->
+  <g>
+    <rect x="120" y="210" width="8" height="14" fill="#e57a5b" transform="rotate(25 124 217)"/>
+    <rect x="200" y="270" width="8" height="14" fill="#f3b744" transform="rotate(-20 204 277)"/>
+    <rect x="560" y="200" width="8" height="14" fill="#8fd2b6" transform="rotate(40 564 207)"/>
+    <rect x="640" y="280" width="8" height="14" fill="#fdf4e2" transform="rotate(-35 644 287)"/>
+    <rect x="420" y="160" width="7" height="12" fill="#e57a5b" transform="rotate(15 423 166)"/>
+    <circle cx="300" cy="200" r="5" fill="#f3b744"/>
+    <circle cx="520" cy="240" r="5" fill="#8fd2b6"/>
+    <circle cx="180" cy="330" r="4" fill="#fdf4e2"/>
+    <circle cx="660" cy="350" r="4" fill="#f3b744"/>
+  </g>
+
+  <!-- stage -->
+  <rect x="80" y="500" width="640" height="70" rx="10" fill="url(#stage)"/>
+  <rect x="80" y="486" width="640" height="20" rx="8" fill="#c9975b"/>
+  <rect x="80" y="560" width="640" height="14" fill="#4f321d"/>
+
+  <!-- graduate center -->
+  <g transform="translate(400 360)">
+    <circle cx="0" cy="0" r="36" fill="#8d5a3b"/>
+    <path d="M-38-8c0-26 18-40 38-40s38 14 38 40c-10-9-23-13-38-13s-28 4-38 13z" fill="#241a17"/>
+    <path d="M-34-26l34-20 34 20-34 12z" fill="#0c2b2e"/>
+    <rect x="-18" y="-44" width="36" height="12" rx="3" fill="#0c2b2e"/>
+    <path d="M34-24v22" stroke="#f3b744" stroke-width="3"/>
+    <circle cx="34" cy="1" r="5" fill="#f3b744"/>
+    <circle cx="-12" cy="-6" r="3" fill="#0c2b2e"/>
+    <circle cx="12" cy="-6" r="3" fill="#0c2b2e"/>
+    <path d="M-9 10c6 6 12 6 18 0" stroke="#0c2b2e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M0 36c34 0 48 24 48 54v40h-96v-40c0-30 14-54 48-54z" fill="#fdf4e2"/>
+    <path d="M0 36v42" stroke="#c9972c" stroke-width="3"/>
+    <path d="M0 78l-16 10 16 10 16-10z" fill="#f3b744"/>
+    <path d="M-48 70c-16 10-22 26-22 44M48 70c16 10 22 26 22 44" stroke="#fdf4e2" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <circle cx="-70" cy="120" r="10" fill="#8d5a3b"/>
+    <circle cx="70" cy="120" r="10" fill="#8d5a3b"/>
+    <rect x="-40" y="104" width="80" height="46" rx="5" fill="#fdf4e2" stroke="#c9972c" stroke-width="2" transform="rotate(-3)"/>
+    <path d="M-26 118h52M-26 130h40" stroke="#8fd2b6" stroke-width="3" stroke-linecap="round" transform="rotate(-3)"/>
+  </g>
+
+  <!-- graduate left -->
+  <g transform="translate(200 380)">
+    <circle cx="0" cy="0" r="30" fill="#5c3a26"/>
+    <path d="M-31-6c0-22 14-34 31-34s31 12 31 34c-8-8-19-11-31-11s-23 3-31 11z" fill="#1e1613"/>
+    <path d="M-29-22l29-17 29 17-29 10z" fill="#0c2b2e"/>
+    <rect x="-15" y="-37" width="30" height="10" rx="3" fill="#0c2b2e"/>
+    <path d="M0 30c29 0 41 21 41 47v34h-82v-34c0-26 12-47 41-47z" fill="#8fd2b6"/>
+    <path d="M0 30v38" stroke="#1b7a5d" stroke-width="3"/>
+    <path d="M-41 60c-14 10-18 24-18 40M41 60c14 10 18 24 18 40" stroke="#8fd2b6" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <circle cx="-59" cy="104" r="8" fill="#5c3a26"/>
+    <circle cx="59" cy="104" r="8" fill="#5c3a26"/>
+    <rect x="-34" y="92" width="68" height="40" rx="5" fill="#fdf4e2" stroke="#0f4f52" stroke-width="2"/>
+    <path d="M-22 104h44M-22 114h34" stroke="#f3b744" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- graduate right -->
+  <g transform="translate(600 384)">
+    <circle cx="0" cy="0" r="30" fill="#c48a63"/>
+    <path d="M-31-5c0-21 14-33 31-33s31 12 31 33c-8-7-19-10-31-10s-23 3-31 10z" fill="#3d271a"/>
+    <path d="M-8-31c20-4 31 6 34 22-9-4-13 1-21-1s-13-9-13-21z" fill="#3d271a"/>
+    <path d="M-29-21l29-17 29 17-29 10z" fill="#0c2b2e"/>
+    <rect x="-15" y="-36" width="30" height="10" rx="3" fill="#0c2b2e"/>
+    <path d="M0 30c29 0 41 20 41 46v35h-82v-35c0-26 12-46 41-46z" fill="#f3b744"/>
+    <path d="M0 30v40" stroke="#c9972c" stroke-width="3"/>
+    <path d="M-41 60c-14 10-18 24-18 40M41 60c14 10 18 24 18 40" stroke="#f3b744" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <circle cx="-59" cy="104" r="8" fill="#c48a63"/>
+    <circle cx="59" cy="104" r="8" fill="#c48a63"/>
+    <rect x="-34" y="92" width="68" height="40" rx="5" fill="#fdf4e2" stroke="#c9972c" stroke-width="2" transform="rotate(3)"/>
+  </g>
+
+  <!-- stars -->
+  <g fill="#f3b744">
+    <path d="M270 190l5 11 12 1-9 8 2 12-10-6-10 6 2-12-9-8 12-1z"/>
+    <path d="M540 170l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z"/>
+    <path d="M690 220l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z"/>
+  </g>
+</svg>

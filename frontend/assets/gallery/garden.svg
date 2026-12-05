@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of children watering plants in the school garden">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6ea"/>
+      <stop offset="1" stop-color="#eff8e7"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8713c"/>
+      <stop offset="1" stop-color="#7c4e2b"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cb98e"/>
+      <stop offset="1" stop-color="#4c9e70"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="120" cy="92" r="46" fill="#f3b744"/>
+  <g fill="#fffdf7" opacity=".85">
+    <ellipse cx="600" cy="90" rx="62" ry="24"/>
+    <ellipse cx="650" cy="80" rx="42" ry="18"/>
+    <ellipse cx="300" cy="60" rx="44" ry="16"/>
+  </g>
+
+  <!-- fence -->
+  <g stroke="#c9975b" stroke-width="9" stroke-linecap="round">
+    <path d="M40 200v150M120 200v150M200 200v150M280 200v150M360 200v150M440 200v150M520 200v150M600 200v150M680 200v150M760 200v150"/>
+    <path d="M20 230h760M20 300h760" stroke-width="7"/>
+  </g>
+
+  <!-- school in distance -->
+  <g transform="translate(620 150) scale(.8)">
+    <path d="M0 60l90-34 90 34z" fill="#a34a36"/>
+    <rect x="18" y="60" width="144" height="80" fill="#f6e9d2"/>
+    <rect x="40" y="78" width="26" height="28" fill="#bfe6ea" stroke="#c9975b" stroke-width="3"/>
+    <rect x="100" y="78" width="26" height="28" fill="#bfe6ea" stroke="#c9975b" stroke-width="3"/>
+    <rect x="72" y="106" width="32" height="34" fill="#8a5a32"/>
+    <rect x="-4" y="52" width="188" height="10" fill="#8a3a29"/>
+  </g>
+
+  <!-- grass -->
+  <rect y="330" width="800" height="270" fill="url(#grass)"/>
+
+  <!-- garden beds -->
+  <g>
+    <ellipse cx="240" cy="470" rx="200" ry="50" fill="#8a5a32" opacity=".3"/>
+    <rect x="60" y="440" width="360" height="56" rx="20" fill="url(#soil)"/>
+    <rect x="60" y="440" width="360" height="12" rx="6" fill="#b07b45"/>
+    <path d="M84 468h312M84 480h312" stroke="#6d4426" stroke-width="2" opacity=".5"/>
+
+    <rect x="460" y="486" width="300" height="52" rx="18" fill="url(#soil)"/>
+    <rect x="460" y="486" width="300" height="12" rx="6" fill="#b07b45"/>
+
+    <!-- plants bed 1 -->
+    <g transform="translate(110 440)">
+      <path d="M0 0c-18-8-22-34-10-48 14 10 16 32 10 48zM0 0c14-12 14-38 0-50-12 14-12 36 0 50zM0 0c4-16 16-26 30-28-2 18-14 28-30 28z" fill="#2f8a63"/>
+      <path d="M0 0v10" stroke="#1e6b4b" stroke-width="3"/>
+    </g>
+    <g transform="translate(180 442) scale(.9)">
+      <path d="M0 0c-18-8-22-34-10-48 14 10 16 32 10 48zM0 0c14-12 14-38 0-50-12 14-12 36 0 50zM0 0c4-16 16-26 30-28-2 18-14 28-30 28z" fill="#3f9a6d"/>
+      <path d="M0 0v10" stroke="#1e6b4b" stroke-width="3"/>
+    </g>
+    <g transform="translate(250 438)">
+      <path d="M0 0c-18-8-22-34-10-48 14 10 16 32 10 48zM0 0c14-12 14-38 0-50-12 14-12 36 0 50zM0 0c4-16 16-26 30-28-2 18-14 28-30 28z" fill="#2f8a63"/>
+      <path d="M0 0v10" stroke="#1e6b4b" stroke-width="3"/>
+    </g>
+    <g transform="translate(320 442) scale(.85)">
+      <path d="M0 0c-18-8-22-34-10-48 14 10 16 32 10 48zM0 0c14-12 14-38 0-50-12 14-12 36 0 50zM0 0c4-16 16-26 30-28-2 18-14 28-30 28z" fill="#3f9a6d"/>
+      <path d="M0 0v10" stroke="#1e6b4b" stroke-width="3"/>
+    </g>
+    <g transform="translate(388 440) scale(.95)">
+      <path d="M0 0c-18-8-22-34-10-48 14 10 16 32 10 48zM0 0c14-12 14-38 0-50-12 14-12 36 0 50zM0 0c4-16 16-26 30-28-2 18-14 28-30 28z" fill="#2f8a63"/>
+      <path d="M0 0v10" stroke="#1e6b4b" stroke-width="3"/>
+    </g>
+
+    <!-- tomato plants bed 2 -->
+    <g transform="translate(510 486)">
+      <path d="M0 0c-12-10-12-30 0-40 12 10 12 30 0 40z" fill="#2f8a63"/>
+      <circle cx="-12" cy="-24" r="8" fill="#e57a5b"/>
+      <circle cx="12" cy="-30" r="7" fill="#e57a5b"/>
+      <circle cx="2" cy="-8" r="6" fill="#e57a5b"/>
+    </g>
+    <g transform="translate(580 488)">
+      <path d="M0 0c-12-10-12-30 0-40 12 10 12 30 0 40z" fill="#3f9a6d"/>
+      <circle cx="-12" cy="-28" r="7" fill="#e57a5b"/>
+      <circle cx="10" cy="-20" r="8" fill="#e57a5b"/>
+    </g>
+    <g transform="translate(660 486)">
+      <path d="M0 0c-12-10-12-30 0-40 12 10 12 30 0 40z" fill="#2f8a63"/>
+      <circle cx="0" cy="-26" r="8" fill="#e57a5b"/>
+      <circle cx="-14" cy="-10" r="6" fill="#f3b744"/>
+    </g>
+    <g transform="translate(720 488)">
+      <path d="M0 0c-12-10-12-30 0-40 12 10 12 30 0 40z" fill="#3f9a6d"/>
+      <circle cx="8" cy="-24" r="7" fill="#e57a5b"/>
+    </g>
+  </g>
+
+  <!-- watering can -->
+  <g transform="translate(412 384)">
+    <path d="M-28 20h56v36c0 8-10 12-28 12s-28-4-28-12z" fill="#7fb5d6"/>
+    <path d="M28 30h10c8 0 12 6 12 12s-4 12-12 12h-10z" fill="#5e97bd"/>
+    <path d="M-30 26c-10 8-16 22-18 36" stroke="#5e97bd" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M-50 62c-4 2-6 6-6 10" stroke="#7fb5d6" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-20 20c8-12 36-12 44 0" stroke="#5e97bd" stroke-width="5" fill="none"/>
+    <path d="M-48 66c-6 4-8 10-8 16M-40 72c-4 4-6 8-6 12M-56 58c-6 2-10 6-12 12" stroke="#7fb5d6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- child watering left -->
+  <g transform="translate(470 320)">
+    <circle cx="0" cy="0" r="32" fill="#5c3a26"/>
+    <path d="M-33-5c0-22 15-35 33-35s33 13 33 35c-8-7-20-11-33-11s-25 4-33 11z" fill="#1e1613"/>
+    <circle cx="-11" cy="-5" r="3" fill="#0c2b2e"/>
+    <circle cx="11" cy="-5" r="3" fill="#0c2b2e"/>
+    <path d="M-8 10c5 5 11 5 16 0" stroke="#0c2b2e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M0 31c29 0 41 22 41 48v26h-82V79c0-26 12-48 41-48z" fill="#f3b744"/>
+    <path d="M0 31v34" stroke="#c9972c" stroke-width="3"/>
+    <path d="M-41 62c-14 8-20 22-18 36M41 62c14 10 18 22 16 36" stroke="#f3b744" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <circle cx="-58" cy="100" r="9" fill="#5c3a26"/>
+    <circle cx="56" cy="100" r="9" fill="#5c3a26"/>
+    <path d="M-14 88v38M14 88v38" stroke="#0c2b2e" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- child with basket right -->
+  <g transform="translate(210 336)">
+    <circle cx="0" cy="0" r="31" fill="#c48a63"/>
+    <path d="M-32-4c0-21 14-34 32-34s32 13 32 34c-8-7-19-10-32-10s-24 3-32 10z" fill="#3d271a"/>
+    <path d="M-8-31c20-4 32 6 35 23-9-4-13 1-22-1s-13-9-13-22z" fill="#3d271a"/>
+    <path d="M0 30c29 0 41 21 41 47v26h-82V77c0-26 12-47 41-47z" fill="#e57a5b"/>
+    <path d="M-41 61c-14 8-18 22-16 36M41 61c14 10 18 22 16 36" stroke="#e57a5b" stroke-width="15" stroke-linecap="round" fill="none"/>
+    <circle cx="-57" cy="100" r="9" fill="#c48a63"/>
+    <circle cx="57" cy="100" r="9" fill="#c48a63"/>
+    <path d="M-14 87v38M14 87v38" stroke="#0c2b2e" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-14 56h40l-6 30h-28z" fill="#c9975b"/>
+    <path d="M-8 56c4-11 20-11 26 0" stroke="#8a5a32" stroke-width="4" fill="none"/>
+    <circle cx="0" cy="68" r="5" fill="#e57a5b"/>
+    <circle cx="16" cy="72" r="5" fill="#e57a5b"/>
+  </g>
+
+  <!-- butterfly and bee -->
+  <g transform="translate(600 240)">
+    <path d="M0 0c-14-14-30-8-28 6s18 14 28 2z" fill="#f3b744"/>
+    <path d="M0 0c14-14 30-8 28 6s-18 14-28 2z" fill="#e57a5b"/>
+    <path d="M0 0v12" stroke="#0c2b2e" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(700 250)">
+    <ellipse cx="0" cy="0" rx="7" ry="5" fill="#f3b744"/>
+    <path d="M-6-2c-6-6-10-2-8 4M6-2c6-6 10-2 8 4" stroke="#fdf4e2" stroke-width="2" fill="none"/>
+    <path d="M6 0l6 3" stroke="#0c2b2e" stroke-width="2"/>
+  </g>
+</svg>
